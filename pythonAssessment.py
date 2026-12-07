@@ -54,12 +54,15 @@ def calculate_average_word_length(text):
 
 
 def count_paragraphs(text):
-    paragraphs =text.split("\n\n")
+    if text == "":
+        return 1
+
+    paragraphs = text.split("\n\n")
     count = 0
     for paragraph in paragraphs:
         if paragraph.strip() != "":
             count += 1
-    return count
+        return count
 
 
 def count_sentences(text):
